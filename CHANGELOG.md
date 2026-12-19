@@ -13,5 +13,6 @@ wb2api —— 把 WorkBuddy/CodeBuddy 订阅包装为 OpenAI 兼容 API（非官
 
 ### 变更
 
+- README 明确插件构建锁定并以 CLIProxyAPI `v7.2.30` 为已验证宿主版本；宿主升级需要先更新锁定、重建并验证 ABI 组合。
 - 插件元数据中的仓库地址由个人号 `holtwood/wb2api` 更正为组织仓库
   `holtwood-projects/wb2api`。
